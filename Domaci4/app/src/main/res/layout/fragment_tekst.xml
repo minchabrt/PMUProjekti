@@ -1,79 +1,71 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical">
+    android:fillViewport="true">
 
-    <TextView
-        android:id="@+id/maintext"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:fontFamily="sans-serif-black"
-        android:text="Aleksa Mincic"
-        android:textAlignment="center"
-        android:textSize="48sp" />
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="12dp">
 
-    <ImageView
-        android:id="@+id/logo"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="-60dp"
-        android:scaleType="center"
-        android:scaleX="0.5"
-        android:scaleY="0.5"
-        android:src="@drawable/_1701518784022" />
+        <TextView
+            android:id="@+id/maintext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="sans-serif-black"
+            android:text="@string/autor"
+            android:textAlignment="center"
+            android:textSize="34sp" />
 
-    <TextView
-        android:id="@+id/chooseText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="-30dp"
-        android:fontFamily="sans-serif-medium"
-        android:text="Izaberi željeni tekst:"
-        android:textAlignment="center"
-        android:textSize="20sp" />
+        <ImageView
+            android:contentDescription="@null"
+            android:id="@+id/logo"
+            android:layout_width="match_parent"
+            android:layout_height="112dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/_1701518784022" />
 
-    <EditText
-        android:id="@+id/choosen_text"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="48dp"
-        android:layout_marginEnd="48dp"
-        android:ems="10"
-        android:hint="(1, 2 ili 3)"
-        android:inputType="text"
-        android:textAlignment="center" />
+        <TextView
+            android:id="@+id/chooseText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/izaberi_tekst"
+            android:textAlignment="center"
+            android:textSize="20sp" />
 
-    <Button
-        android:id="@+id/choose_btn"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="48dp"
-        android:layout_marginEnd="48dp"
-        android:text="IZABERI" />
+        <EditText
+            android:id="@+id/choosen_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="48dp"
+            android:layout_marginEnd="48dp"
+            android:ems="10"
+            android:hint="@string/unos_teksta"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:textAlignment="center" />
 
-    <ScrollView
-        android:id="@+id/scrolltext"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginStart="48dp"
-        android:layout_marginTop="16dp"
-        android:layout_marginEnd="48dp"
-        android:layout_marginBottom="16dp"
-        android:layout_weight="1">
+        <Button
+            android:id="@+id/choose_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="48dp"
+            android:layout_marginEnd="48dp"
+            android:text="@string/izaberi" />
 
         <TextView
             android:id="@+id/scrolltext_text"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
-    </ScrollView>
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginTop="12dp" />
 
-    <Button
-        android:id="@+id/btnNazad"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginBottom="16dp"
-        android:text="NAZAD" />
-</LinearLayout>
+        <include layout="@layout/dugmad_igre" />
+    </LinearLayout>
+</ScrollView>

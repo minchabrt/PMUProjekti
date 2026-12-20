@@ -3,6 +3,7 @@ plugins {
 }
 
 android {
+    buildFeatures { dataBinding = true }
     namespace = "com.example.pristupdomacimaapp"
     compileSdk {
         version = release(37)

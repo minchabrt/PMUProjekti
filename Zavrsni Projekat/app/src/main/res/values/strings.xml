@@ -1,0 +1,37 @@
+<resources>
+    <string name="brand">Liska</string>
+    <string name="shop">SOBNE BILJKE</string>
+    <string name="catalog">Katalog</string>
+    <string name="count">Artikala: %1$d</string>
+    <string name="search">Pretraži po nazivu</string>
+    <string name="new_plant">Nova biljka</string>
+    <string name="add">Dodaj biljku</string>
+    <string name="edit">Izmeni biljku</string>
+    <string name="save">Sačuvaj izmene</string>
+    <string name="name">Naziv biljke</string>
+    <string name="height">Visina (cm)</string>
+    <string name="price">Cena (RSD)</string>
+    <string name="stock">Količina</string>
+    <string name="type">Grupa biljaka</string>
+    <string-array name="groups">
+        <item>Lisnate biljke</item>
+        <item>Sukulenti</item>
+        <item>Cvetnice</item>
+        <item>Uspravne biljke</item>
+    </string-array>
+    <string name="description">Opis i nega (opciono)</string>
+    <string name="delete">Obriši biljku</string>
+    <string name="confirm">Obrisati biljku „%1$s“ iz kataloga?</string>
+    <string name="cancel">Odustani</string>
+    <string name="back">Nazad na katalog</string>
+    <string name="empty">Katalog je prazan. Dodaj prvu biljku.</string>
+    <string name="no_match">Nema biljaka za ovu pretragu.</string>
+    <string name="unavailable">Nema na stanju</string>
+    <string name="available">Na stanju: %1$d</string>
+    <string name="size">%1$d cm</string>
+    <string name="required">Unesi naziv biljke</string>
+    <string name="positive">Unesi ceo broj veći od nule</string>
+    <string name="quantity_error">Unesi nulu ili pozitivan ceo broj</string>
+    <string name="load_error">Biljka nije dostupna. Vrati se u katalog.</string>
+    <string name="write_error">Promena nije sačuvana. Pokušaj ponovo.</string>
+</resources>

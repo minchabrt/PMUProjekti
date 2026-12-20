@@ -1,5 +1,41 @@
 <resources>
     <string name="app_name">PristupDomacimaApp</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="gotovo">Gotovo</string>
+    <string name="nazad">Nazad</string>
+    <string name="rezultat_igre">Rezultat: %1$s</string>
+    <string name="vreme">Preostalo vreme: %1$d s</string>
+    <string name="istek">Vreme je isteklo!</string>
+    <string name="prethodna">Prethodna partija: %1$s</string>
+    <string name="greska_polje">Unesi broj od 1 do 9</string>
+    <string name="greska_tekst">Unesi broj od 1 do 3</string>
+    <string name="opcija">Izabrana opcija: %1$d</string>
+    <string name="bez_opcije">Nije izabrana opcija</string>
+    <string name="zbir_kockica">Zbir: %1$d</string>
+    <string name="baci">Baci</string>
+    <string name="kocka">Kockica: %1$d</string>
+    <string name="iks_oks">IksOks</string>
+    <string name="unos_polja">unesi polje</string>
+    <string name="plavi">PLAVI</string>
+    <string name="crveni">CRVENI</string>
+    <string name="nova_partija">NOVA PARTIJA</string>
+    <string name="zbir">Zbir:</string>
+    <string name="autor">Aleksa Mincic</string>
+    <string name="izaberi_tekst">Izaberi željeni tekst:</string>
+    <string name="unos_teksta">(1, 2 ili 3)</string>
+    <string name="izaberi">IZABERI</string>
+    <string name="broj">%1$d</string>
+    <string name="polje_1">P1</string>
+    <string name="polje_2">P2</string>
+    <string name="polje_3">P3</string>
+    <string name="polje_4">P4</string>
+    <string name="polje_5">P5</string>
+    <string name="polje_6">P6</string>
+    <string name="polje_7">P7</string>
+    <string name="polje_8">P8</string>
+    <string name="polje_9">P9</string>
+    <string-array name="tekstovi">
+        <item>Lorem ipsum dolor sit amet, consectetur adipiscing elit. \n Aenean felis arcu, pharetra sed ligula a, venenatis pretium purus. \n Vivamus dignissim lobortis ultricies. Morbi a nunc risus. \n Integer justo orci, rutrum in egestas sed, ultrices ut leo. \n Maecenas vitae orci malesuada, rutrum arcu sed, ultrices est. \n Proin in magna commodo, placerat nunc vitae, pulvinar ante. Morbi porttitor diam in turpis rutrum, accumsan tincidunt nisi scelerisque. \n Nulla mattis massa volutpat ornare pharetra. \n Duis tempus urna nec justo vulputate suscipit. \n Lorem ipsum dolor sit amet, consectetur adipiscing elit. \n Fusce dignissim sed purus ac convallis.</item>
+        <item>Suspendisse feugiat ipsum vitae purus facilisis, sit amet commodo lorem condimentum. \n Curabitur vel porta lorem. Nullam sagittis, felis non interdum varius, sapien est semper nibh, eget egestas nisi metus a nibh. \n Etiam ornare felis et purus mollis aliquet. \n Ut nec vehicula metus, in luctus turpis. \n Proin tortor risus, elementum ut pellentesque non, eleifend nec turpis. \n Cras vestibulum ligula odio, non viverra nulla volutpat sit amet. \n Nunc in augue augue. \n Duis ultrices risus a sapien finibus aliquam.</item>
+        <item>Mauris molestie eros finibus finibus rhoncus. \n Aliquam molestie maximus ante quis convallis. \n Aliquam elementum turpis ac sapien vulputate accumsan. \n Praesent aliquam feugiat sem eget fermentum. \n Curabitur accumsan gravida gravida. \n Proin et lobortis turpis. \n Curabitur hendrerit nisl purus, id rutrum lectus vestibulum at. \n Curabitur maximus quam ut convallis molestie. \n Sed venenatis odio quis nunc consequat interdum. \n Aenean a justo placerat, maximus nunc a, feugiat felis. \n Vivamus lobortis convallis nisl vel egestas. \n Etiam pretium urna sem, ut eleifend urna commodo sit amet. \n Nunc eget lobortis ipsum.</item>
+    </string-array>
 </resources>
