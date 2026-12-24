@@ -6,7 +6,15 @@
     <fragment
         android:id="@+id/catalogFragment"
         android:name="com.example.liska.catalog.CatalogFragment">
+        <action android:id="@+id/openDetails" app:destination="@id/detailsFragment" />
         <action android:id="@+id/openEditor" app:destination="@id/editorFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="com.example.liska.details.DetailsFragment">
+        <argument android:name="plantId" app:argType="long" />
+        <action android:id="@+id/editPlant" app:destination="@id/editorFragment" />
     </fragment>
 
     <fragment

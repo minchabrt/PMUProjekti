@@ -20,56 +20,24 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <FrameLayout
+            <ImageView
+                android:id="@+id/illustration"
                 android:layout_width="match_parent"
-                android:layout_height="124dp">
-                <ImageView
-                    android:id="@+id/illustration"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:paddingTop="8dp"
-                    android:contentDescription="@null" />
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="end"
-                    android:layout_margin="8dp"
-                    android:background="@drawable/size_badge"
-                    android:paddingHorizontal="7dp"
-                    android:paddingVertical="3dp"
-                    android:text="@{@string/size(plant.heightCm)}"
-                    android:textColor="#214D3D"
-                    android:textSize="11sp" />
-            </FrameLayout>
+                android:layout_height="124dp"
+                android:paddingTop="8dp"
+                android:contentDescription="@null" />
+
             <TextView
                 android:id="@+id/plantName"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="12dp"
-                android:layout_marginTop="10dp"
+                android:layout_marginVertical="12dp"
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:text="@{plant.name}"
                 android:textSize="17sp"
                 android:textStyle="bold" />
-            <TextView
-                android:id="@+id/priceLabel"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginHorizontal="12dp"
-                android:text="@{plant.priceLabel()}"
-                android:textColor="#225843"
-                android:textSize="16sp" />
-            <TextView
-                android:id="@+id/availability"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginHorizontal="12dp"
-                android:layout_marginTop="4dp"
-                android:layout_marginBottom="12dp"
-                android:text="@{plant.stock == 0 ? @string/unavailable : @string/available(plant.stock)}"
-                android:textColor="@{plant.stock == 0 ? 0xFF9F3623 : 0xFF53695D}"
-                android:textSize="13sp" />
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
 </layout>

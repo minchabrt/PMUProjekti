@@ -2,6 +2,7 @@ package com.example.liska.data
 
 class PlantRepository(private val dao: PlantDao) {
     val plants = dao.observeAll()
+    fun observePlant(id: Long) = dao.observePlant(id)
     suspend fun find(id: Long) = dao.find(id)
 
     suspend fun save(plant: Plant) {

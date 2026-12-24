@@ -14,6 +14,9 @@ interface PlantDao {
     @Query("SELECT * FROM plants WHERE id = :id")
     suspend fun find(id: Long): Plant?
 
+    @Query("SELECT * FROM plants WHERE id = :id")
+    fun observePlant(id: Long): LiveData<Plant?>
+
     @Insert
     suspend fun insert(plant: Plant): Long
 

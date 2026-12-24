@@ -5,6 +5,7 @@ import android.view.View
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
+import androidx.navigation.NavDirections
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.GridLayoutManager
 import com.example.liska.LiskaApp
@@ -21,7 +22,7 @@ class CatalogFragment : Fragment(R.layout.fragment_catalog) {
         val binding = FragmentCatalogBinding.bind(view)
         binding.lifecycleOwner = viewLifecycleOwner
         binding.vm = model
-        val adapter = PlantAdapter { id -> open(id) }
+        val adapter = PlantAdapter { id -> open(CatalogFragmentDirections.openDetails(id)) }
         val columns = (resources.configuration.screenWidthDp / 165).coerceIn(1, 5)
         val gridLayout = GridLayoutManager(requireContext(), columns)
         binding.grid.layoutManager = gridLayout
@@ -37,14 +38,14 @@ class CatalogFragment : Fragment(R.layout.fragment_catalog) {
         }
         binding.add.setOnClickListener {
             model.query.value = ""
-            open(0L)
+            open(CatalogFragmentDirections.openEditor(0L))
         }
     }
 
-    private fun open(id: Long) {
+    private fun open(direction: NavDirections) {
         val nav = findNavController()
         if (nav.currentDestination?.id == R.id.catalogFragment) {
-            nav.navigate(CatalogFragmentDirections.openEditor(id))
+            nav.navigate(direction)
         }
     }
 }
